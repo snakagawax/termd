@@ -1,0 +1,8 @@
+[package]
+name = "termd-syntax"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+syntect = { workspace = true }
+ratatui = { workspace = true }

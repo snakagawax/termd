@@ -1,0 +1,14 @@
+[package]
+name = "termd-core"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+pulldown-cmark = { workspace = true }
+ropey = { workspace = true }
+ratatui = { workspace = true }
+unicode-width = { workspace = true }
+termd-syntax = { path = "../termd-syntax" }
+
+[dev-dependencies]
+pretty_assertions = "1.4"

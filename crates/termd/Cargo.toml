@@ -1,0 +1,18 @@
+[package]
+name = "termd"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "termd"
+path = "src/main.rs"
+
+[lib]
+name = "termd"
+path = "src/lib.rs"
+
+[dependencies]
+termd-core = { path = "../termd-core" }
+termd-syntax = { path = "../termd-syntax" }
+ratatui = { workspace = true }
+crossterm = { workspace = true }

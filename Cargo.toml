@@ -1,0 +1,15 @@
+[workspace]
+members = ["crates/termd-core", "crates/termd-syntax", "crates/termd"]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+
+[workspace.dependencies]
+pulldown-cmark = "0.12"
+ropey = "1.6"
+syntect = { version = "5.2", default-features = false, features = ["default-fancy"] }
+ratatui = "0.29"
+crossterm = "0.28"
+unicode-width = "0.2"

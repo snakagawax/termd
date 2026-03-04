@@ -1,0 +1,21 @@
+/target
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# AI assistants
+CLAUDE.md
+.claude/
+.copilot/
+copilot-instructions.md
+.cursorrules
+.cursor/

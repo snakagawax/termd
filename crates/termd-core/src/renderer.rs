@@ -237,9 +237,9 @@ fn render_list_rendered(text: &str, ordered: bool) -> Vec<Line<'static>> {
             lines_out.push(Line::from(spans));
             item_index += 1;
         } else if trimmed.chars().take_while(|c| c.is_ascii_digit()).count() > 0
-            && trimmed.find(". ").is_some_and(|pos| {
-                trimmed[..pos].chars().all(|c| c.is_ascii_digit())
-            })
+            && trimmed
+                .find(". ")
+                .is_some_and(|pos| trimmed[..pos].chars().all(|c| c.is_ascii_digit()))
         {
             let dot_pos = trimmed.find(". ").unwrap();
             let content = trimmed[dot_pos + 2..].to_string();
@@ -489,9 +489,7 @@ fn render_heading_raw(text: &str) -> Vec<Line<'static>> {
 }
 
 fn render_paragraph_raw(text: &str) -> Vec<Line<'static>> {
-    text.lines()
-        .map(colorize_inline_syntax)
-        .collect()
+    text.lines().map(colorize_inline_syntax).collect()
 }
 
 fn render_code_block_raw(text: &str) -> Vec<Line<'static>> {

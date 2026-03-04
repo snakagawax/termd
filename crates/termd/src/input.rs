@@ -35,8 +35,8 @@ pub struct KeyMap {
     pub picker_filtering: HashMap<KeyCombo, Action>,
 }
 
-impl KeyMap {
-    pub fn default() -> Self {
+impl Default for KeyMap {
+    fn default() -> Self {
         Self {
             editing: default_editing_bindings(),
             picker: default_picker_bindings(),
